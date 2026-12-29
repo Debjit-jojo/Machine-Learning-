@@ -4,7 +4,7 @@ df=pd.read_csv('/content/sales_data.csv')
 
 #display the first 5 rows, shape, column names, and data types.
 print("First  5 rows")
-print(df.head())
+
 print("\nShape :\n",df.shape)
 print("Columns :\n",df.columns)
 print("data types :",df.dtypes)
