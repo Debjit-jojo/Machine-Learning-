@@ -33,7 +33,7 @@ plt.xlabel('Product Category')
 plt.ylabel('Total Sales Amount')
 plt.show()
 
-#Seaborn Library
+#Seaborn problems
 import seaborn as sns
 import matplotlib.pyplot as plt
 corr_matrix = df[['Transaction_Amount', 'Discount_Applied', 'Is_Fraudulent']].corr()
