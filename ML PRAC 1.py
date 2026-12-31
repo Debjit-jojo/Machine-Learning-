@@ -7,7 +7,7 @@ print("First  5 rows")
 
 print("\nShape :\n",df.shape)
 print("Columns :\n",df.columns)
-print("data types :",df.dtypes)
+
 
 # NumPy array math
 import numpy as np
